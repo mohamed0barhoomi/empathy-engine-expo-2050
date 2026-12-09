@@ -1,0 +1,491 @@
+{
+  "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001636) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "results": [
+    {
+      "area": "Loading",
+      "name": "the 3D world starts",
+      "ok": true,
+      "detail": "ready after 6487 ms"
+    },
+    {
+      "area": "Loading",
+      "name": "page language is declared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Arrival",
+      "name": "the welcome explains scroll, click and switching sides",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Arrival",
+      "name": "“Enter the town” starts the experience",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Arrival",
+      "name": "the drone flies down to the first stop by itself",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Camera",
+      "name": "scrolling down moves the drone forward",
+      "ok": true,
+      "detail": "0.180 → 0.380"
+    },
+    {
+      "area": "Camera",
+      "name": "scrolling up moves it backward",
+      "ok": true,
+      "detail": "0.380 → 0.179"
+    },
+    {
+      "area": "Camera",
+      "name": "the page itself never scrolls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Camera",
+      "name": "a jump between stops is a smooth flight, not a cut",
+      "ok": true,
+      "detail": "141 m in 6.5 s, 354 frames, largest step 2.70 m"
+    },
+    {
+      "area": "Camera",
+      "name": "arrow keys fly without a wheel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Camera",
+      "name": "Page Down jumps to the next stop",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Camera",
+      "name": "the rail jumps to any stop",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Problem",
+      "name": "four statistics with four different claims",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Problem",
+      "name": "the class of 30 lights 5, 10, 14 and 4",
+      "ok": true,
+      "detail": "5,10,14,4"
+    },
+    {
+      "area": "Problem",
+      "name": "every figure links to its source in a new tab",
+      "ok": true,
+      "detail": "3 links"
+    },
+    {
+      "area": "Problem",
+      "name": "Esc closes the panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Characters",
+      "name": "all seven people are in view at the gate with a name tag",
+      "ok": true,
+      "detail": "maya leo sami ines theo barros okafor"
+    },
+    {
+      "area": "Characters",
+      "name": "the world keeps moving (traffic, people) while you stand still",
+      "ok": true,
+      "detail": "644 draw calls, 1381368 triangles"
+    },
+    {
+      "area": "Characters",
+      "name": "pointing at a body selects that person (3D picking)",
+      "ok": true,
+      "detail": "barros"
+    },
+    {
+      "area": "Characters",
+      "name": "clicking them opens a conversation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Characters",
+      "name": "an observer overhears but cannot speak for anyone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Dialogue",
+      "name": "the conversation offers questions to ask",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Dialogue",
+      "name": "number keys pick a question and the person answers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Dialogue",
+      "name": "Esc returns to the city",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Dialogue",
+      "name": "Sami says different things to Maya and to Leo",
+      "ok": true,
+      "detail": "“Hey. I saved you a seat. You okay?” / “Leo. We need to talk about Maya.”"
+    },
+    {
+      "area": "Accessibility",
+      "name": "name tags are real buttons: keyboard focus and Enter open a conversation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Maya",
+      "name": "choosing Maya at the gate flies to the first moment",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Maya",
+      "name": "the perspective switch shows Maya",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Maya",
+      "name": "the moment opens as a close scene",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Maya",
+      "name": "she thinks in her own voice",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Maya",
+      "name": "three ways to respond",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Maya",
+      "name": "the choice is recorded in the shared story",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Consequences",
+      "name": "characters react with their face and body",
+      "ok": true,
+      "detail": "Maya anxious/talk, Theo laugh"
+    },
+    {
+      "area": "Consequences",
+      "name": "the moment ends by naming what the choice did",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Switch",
+      "name": "one click replays the same moment as Leo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Switch",
+      "name": "the drone has not moved: same place",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Switch",
+      "name": "same people on the same spots",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Leo",
+      "name": "he has his own thoughts about the same event",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Leo",
+      "name": "his choices are not Maya’s choices",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Leo",
+      "name": "clicking a choice works as well as the keyboard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Leo",
+      "name": "he walks over to help (movement cue)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Story",
+      "name": "the end card flies on to the next moment",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Leo",
+      "name": "refusing to post has a consequence: Theo posts it himself",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Shared world",
+      "name": "Maya’s phone now shows Theo as the sender, because Leo refused",
+      "ok": true,
+      "detail": "Theo"
+    },
+    {
+      "area": "Maya",
+      "name": "four ways to respond to the post",
+      "ok": true,
+      "detail": "angry calm mute evidence"
+    },
+    {
+      "area": "Dialogue",
+      "name": "the fictional class chat appears as a phone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Shared world",
+      "name": "because Leo repaired things, Maya wakes to his apology",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Maya",
+      "name": "reporting uses the screenshots she kept earlier",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Shared world",
+      "name": "because Maya reported it, Leo is called in by Mr Barros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Story",
+      "name": "all four moments lived from both sides",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Consequences",
+      "name": "four meters show the state of the shared world",
+      "ok": true,
+      "detail": "99 50 86 9"
+    },
+    {
+      "area": "Consequences",
+      "name": "caring choices on both sides left Maya better off than the start",
+      "ok": true,
+      "detail": "wellbeing 99, hostility 9"
+    },
+    {
+      "area": "Navigation",
+      "name": "the rail marks which moments were lived by whom",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "area": "Solution",
+      "name": "parts are labelled built, simulated or proposed",
+      "ok": true,
+      "detail": "4 built, 1 simulated, 3 proposed"
+    },
+    {
+      "area": "Solution",
+      "name": "every risk has an answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Solution",
+      "name": "it says it does not replace teachers or counsellors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Solution",
+      "name": "research for and against is shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Navigation",
+      "name": "the panel’s button flies to the reflection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Reflection",
+      "name": "both paths are summarised with an ending each",
+      "ok": true,
+      "detail": "Not alone with it / He saw the person"
+    },
+    {
+      "area": "Reflection",
+      "name": "four questions for the audience",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Reflection",
+      "name": "every source is listed with a link",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "area": "Poll",
+      "name": "tapping counts votes and shows percentages",
+      "ok": true,
+      "detail": "2 · 67% | 0 · 0% | 1 · 33% | 0 · 0%"
+    },
+    {
+      "area": "Poll",
+      "name": "the count survives a reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Poll",
+      "name": "the poll can be cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Controls",
+      "name": "Space pauses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Controls",
+      "name": "nothing moves while paused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Controls",
+      "name": "Resume continues",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Presenter",
+      "name": "P opens presenter notes with a timer and a cue",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Presenter",
+      "name": "prepared answers for the defence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Controls",
+      "name": "H shows the controls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Camera",
+      "name": "scrolling is locked during a conversation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Accessibility",
+      "name": "every button and link has a name",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "area": "Accessibility",
+      "name": "one main heading names the current place",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Controls",
+      "name": "Restart clears the story and returns to the welcome",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Performance",
+      "name": "the street runs at a usable frame rate in this browser",
+      "ok": true,
+      "detail": "36 fps on “ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001636) Direct3D11 vs_5_0 ps_5_0, D3D11)”, 835 draw calls, 1368352 triangles, 989 MB heap, loaded in 6487 ms"
+    },
+    {
+      "area": "Accessibility",
+      "name": "with reduced motion the drone cuts to a stop instead of flying",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Phone",
+      "name": "no sideways overflow at 390 px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Phone",
+      "name": "the stop card and the rail fit the screen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Fallback",
+      "name": "without WebGL the page still loads and says so",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Fallback",
+      "name": "the story is still playable as text",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Console",
+      "name": "no errors during the whole walkthrough",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

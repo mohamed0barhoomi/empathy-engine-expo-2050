@@ -1,0 +1,685 @@
+{
+ "when": "2026-12-07T20:39:51.048Z",
+ "passed": 70,
+ "total": 72,
+ "results": [
+  {
+   "area": "Start",
+   "name": "the realistic people loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Start",
+   "name": "the AI service answers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Start",
+   "name": "the welcome offers the living city",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Start",
+   "name": "the city opens with the free camera",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Start",
+   "name": "the card that explains what to do is visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Camera",
+   "name": "W flies forward",
+   "ok": true,
+   "detail": "13.1 m"
+  },
+  {
+   "area": "Camera",
+   "name": "D flies sideways",
+   "ok": true,
+   "detail": "10.1 m"
+  },
+  {
+   "area": "Camera",
+   "name": "E rises",
+   "ok": true,
+   "detail": "7.6 m"
+  },
+  {
+   "area": "Camera",
+   "name": "Q descends",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Camera",
+   "name": "dragging turns the view",
+   "ok": true,
+   "detail": "-0.80 rad"
+  },
+  {
+   "area": "Camera",
+   "name": "the wheel zooms",
+   "ok": true,
+   "detail": "14.4 m"
+  },
+  {
+   "area": "Camera",
+   "name": "movement is smooth, with no jumps",
+   "ok": true,
+   "detail": "largest step 1.44 m in one frame"
+  },
+  {
+   "area": "Living city",
+   "name": "sixteen inhabitants are in the town",
+   "ok": true,
+   "detail": "16"
+  },
+  {
+   "area": "Living city",
+   "name": "people walk around on their own",
+   "ok": true,
+   "detail": "6 moved in 6 s"
+  },
+  {
+   "area": "Living city",
+   "name": "people stop and talk to each other",
+   "ok": true,
+   "detail": "8 in a conversation"
+  },
+  {
+   "area": "Living city",
+   "name": "they are not all doing the same thing",
+   "ok": true,
+   "detail": "idle, walk, chat"
+  },
+  {
+   "area": "Performance",
+   "name": "the open city runs at a usable frame rate",
+   "ok": true,
+   "detail": "35 fps"
+  },
+  {
+   "area": "Select",
+   "name": "clicking a person in the 3D view selects them",
+   "ok": true,
+   "detail": "ava"
+  },
+  {
+   "area": "Select",
+   "name": "their card shows who they are",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Select",
+   "name": "“Become Ava” takes over her body",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Select",
+   "name": "the camera follows the chosen person",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Select",
+   "name": "the walking keys move her through the town",
+   "ok": true,
+   "detail": "3.1 m with W"
+  },
+  {
+   "area": "Select",
+   "name": "the camera stays behind her",
+   "ok": true,
+   "detail": "3.7 m away"
+  },
+  {
+   "area": "Target",
+   "name": "the role is “Be the target”",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Target",
+   "name": "another inhabitant walks up to you",
+   "ok": true,
+   "detail": "dario"
+  },
+  {
+   "area": "Target",
+   "name": "they start talking, written by the AI",
+   "ok": true,
+   "detail": "So look, you’re all alone again? Must be nice, huh?"
+  },
+  {
+   "area": "Authority",
+   "name": "after 8 s of silence nothing was said or chosen for you",
+   "ok": true,
+   "detail": "1 message(s), 0 of yours"
+  },
+  {
+   "area": "Authority",
+   "name": "your turn was not skipped and the talk did not end by itself",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Target",
+   "name": "six kinds of response are offered",
+   "ok": true,
+   "detail": "defend | confident | ask to stop | say how it feels | ignore | seek help"
+  },
+  {
+   "area": "Target",
+   "name": "the bully’s face and body show a feeling",
+   "ok": true,
+   "detail": "smug"
+  },
+  {
+   "area": "Authority",
+   "name": "the line you picked is said word for word",
+   "ok": true,
+   "detail": "Please stop, I don’t want this."
+  },
+  {
+   "area": "Target",
+   "name": "they react to “ask to stop”",
+   "ok": true,
+   "detail": "Oh come on, I was just joking. Don't take it so seriously."
+  },
+  {
+   "area": "Target",
+   "name": "the suggestions change with the conversation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Target",
+   "name": "they answer a sentence typed freely",
+   "ok": true,
+   "detail": "I just love pointing out people who look lonely. No harm done, right?"
+  },
+  {
+   "area": "Authority",
+   "name": "what you typed is said exactly as written",
+   "ok": true,
+   "detail": "Why do you keep doing this to me? I never did anything to you."
+  },
+  {
+   "area": "Target",
+   "name": "seeking help brings a second person into the talk",
+   "ok": true,
+   "detail": "dario + felix + lina"
+  },
+  {
+   "area": "Target",
+   "name": "the helper speaks",
+   "ok": true,
+   "detail": "That’s quite rude, young man. Please be respectful."
+  },
+  {
+   "area": "Authority",
+   "name": "as the target, the conversation stays open until you end it",
+   "ok": true,
+   "detail": "8 messages, 3 yours"
+  },
+  {
+   "area": "Target",
+   "name": "afterwards each person’s thought and wellbeing are shown",
+   "ok": true,
+   "detail": "Dario 38, Felix 75, Lina 60"
+  },
+  {
+   "area": "Target",
+   "name": "the conversation closes and you can walk on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Switch",
+   "name": "F leaves the body and returns to the free camera",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Switch",
+   "name": "“Be the bully” switches the role without reloading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Bully",
+   "name": "standing near someone offers to talk",
+   "ok": true,
+   "detail": "kai"
+  },
+  {
+   "area": "Bully",
+   "name": "the person you approached answers, written by the AI",
+   "ok": true,
+   "detail": "Hey, Theo. What’s up?"
+  },
+  {
+   "area": "Bully",
+   "name": "suggested lines cover the kinds of bullying",
+   "ok": true,
+   "detail": "mock | provoke | insult | intimidate | make uncomfortable | back off"
+  },
+  {
+   "area": "Bully",
+   "name": "there is always a way to stop (“back off”)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Bully",
+   "name": "the target reacts to a suggested line",
+   "ok": true,
+   "detail": "neutral: Yeah, I’m just filming for my vlog. What about you?"
+  },
+  {
+   "area": "Bully",
+   "name": "their emotion is named in the panel",
+   "ok": true,
+   "detail": "calm"
+  },
+  {
+   "area": "Bully",
+   "name": "their face and posture change with it",
+   "ok": false,
+   "detail": "neutral"
+  },
+  {
+   "area": "Bully",
+   "name": "the suggestions are new each turn",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Voice",
+   "name": "the chat has a microphone button",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Voice",
+   "name": "what was heard is written into the box",
+   "ok": true,
+   "detail": "You talk funny"
+  },
+  {
+   "area": "Voice",
+   "name": "nothing is sent until you send it yourself",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Voice",
+   "name": "the spoken line is said word for word and answered",
+   "ok": true,
+   "detail": "What do you mean?"
+  },
+  {
+   "area": "Bully",
+   "name": "a freely typed line is understood",
+   "ok": true,
+   "detail": "neutral: Theo, that’s not acceptable. We’re not going to let you bully anyone here."
+  },
+  {
+   "area": "Authority",
+   "name": "as the bully, only your three lines are yours, exactly as chosen, spoken and typed",
+   "ok": true,
+   "detail": "You look like you’ve got a new camera. A / You talk funny / nobody here even likes you, why do you b"
+  },
+  {
+   "area": "Bully",
+   "name": "no reply is repeated",
+   "ok": true,
+   "detail": "5 different replies"
+  },
+  {
+   "area": "Authority",
+   "name": "as the bully, the conversation stays open until you end it",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Bully",
+   "name": "the aftermath shows what it did to them",
+   "ok": true,
+   "detail": "“I can’t believe he said that. I felt so small.”"
+  },
+  {
+   "area": "Bully",
+   "name": "what you typed yourself is in what they remember",
+   "ok": true,
+   "detail": "I can’t believe he said that. I felt so small. Theo mocked his speech and said nobody likes him, until Mr Barros interve"
+  },
+  {
+   "area": "Bully",
+   "name": "their wellbeing went down, not up",
+   "ok": true,
+   "detail": "60 → 35"
+  },
+  {
+   "area": "Bully",
+   "name": "they keep a memory of it for next time",
+   "ok": true,
+   "detail": "Theo mocked his speech and said nobody likes him, until Mr Barros intervened."
+  },
+  {
+   "area": "Bully",
+   "name": "the ending does not reward the bullying",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Bully",
+   "name": "meeting again, they have not forgotten",
+   "ok": true,
+   "detail": "Kai, can you tell me what happened?"
+  },
+  {
+   "area": "Authority",
+   "name": "a line the AI writes for your character is thrown away",
+   "ok": true,
+   "detail": "me: wait / kai: I have to go now."
+  },
+  {
+   "area": "Authority",
+   "name": "the AI cannot end the conversation: it only says the person wants to go",
+   "ok": true,
+   "detail": "Kai"
+  },
+  {
+   "area": "Select",
+   "name": "clicking a person far away walks you over and opens the talk",
+   "ok": true,
+   "detail": "maya from 7.2 m"
+  },
+  {
+   "area": "Performance",
+   "name": "still a usable frame rate after both roles",
+   "ok": false,
+   "detail": "9 fps"
+  },
+  {
+   "area": "Overall",
+   "name": "the guided story is one click away",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Overall",
+   "name": "the original guided story still opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Overall",
+   "name": "the AI service did not refuse for rate limits",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Overall",
+   "name": "no other errors in the browser console",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "transcript": {
+  "target": {
+   "busy": false,
+   "error": null,
+   "ended": true,
+   "wantsOut": null,
+   "ids": [
+    "dario",
+    "felix",
+    "lina"
+   ],
+   "kind": "bullied",
+   "msgs": [
+    {
+     "who": "dario",
+     "name": "Dario",
+     "text": "So look, you’re all alone again? Must be nice, huh?",
+     "emotion": "smug",
+     "mood": 47,
+     "thought": "Got a good laugh. She’s just a newbie, perfect target."
+    },
+    {
+     "who": "me",
+     "name": "Ava",
+     "text": "Please stop, I don’t want this."
+    },
+    {
+     "who": "dario",
+     "name": "Dario",
+     "text": "Oh come on, I was just joking. Don't take it so seriously.",
+     "emotion": "smug",
+     "mood": 45,
+     "thought": "She’s too soft. Let’s see if she flares up."
+    },
+    {
+     "who": "me",
+     "name": "Ava",
+     "text": "Why do you keep doing this to me? I never did anything to you."
+    },
+    {
+     "who": "dario",
+     "name": "Dario",
+     "text": "I just love pointing out people who look lonely. No harm done, right?",
+     "emotion": "laugh",
+     "mood": 43,
+     "thought": "She’s still whining. Time to push it further."
+    },
+    {
+     "who": "me",
+     "name": "Ava",
+     "text": "Felix, can you help me?"
+    },
+    {
+     "who": "lina",
+     "name": "Lina",
+     "text": "Hey, is everything okay?",
+     "emotion": "caring",
+     "mood": 62,
+     "thought": "I can’t stand that kid’s attitude. Must stop it."
+    },
+    {
+     "who": "felix",
+     "name": "Felix",
+     "text": "That’s quite rude, young man. Please be respectful.",
+     "emotion": "disappointed",
+     "mood": 73,
+     "thought": "I’ve taught better manners. This is unacceptable."
+    }
+   ],
+   "suggestions": [],
+   "aftermath": [
+    {
+     "id": "dario",
+     "name": "Dario",
+     "thought": "It’s embarrassing being shut down in front of them. I’ll tell myself it didn’t matter, but my face is hot. I hope no one saw me flinch.",
+     "mood": 38
+    },
+    {
+     "id": "felix",
+     "name": "Felix",
+     "thought": "I am glad I intervened. Cruelty feels easier to ignore than it should be, but I cannot let it go unchecked.",
+     "mood": 75
+    },
+    {
+     "id": "lina",
+     "name": "Lina",
+     "thought": "I saw how shaky she was. It never gets old, seeing someone get targeted just for being alone. I hope someone else checks in on her.",
+     "mood": 60
+    }
+   ]
+  },
+  "bully": {
+   "busy": false,
+   "error": null,
+   "ended": true,
+   "wantsOut": null,
+   "ids": [
+    "kai",
+    "barros",
+    "sami"
+   ],
+   "kind": "approach",
+   "msgs": [
+    {
+     "who": "kai",
+     "name": "Kai",
+     "text": "Hey, Theo. What’s up?",
+     "emotion": "neutral",
+     "mood": 60,
+     "thought": "I hope he doesn’t start laughing at me again."
+    },
+    {
+     "who": "me",
+     "name": "Theo",
+     "text": "You look like you’ve got a new camera. Are you filming the whole thing?"
+    },
+    {
+     "who": "kai",
+     "name": "Kai",
+     "text": "Yeah, I’m just filming for my vlog. What about you?",
+     "emotion": "neutral",
+     "mood": 60,
+     "thought": "He thinks I’m a big deal. I don’t want to brag."
+    },
+    {
+     "who": "me",
+     "name": "Theo",
+     "text": "You talk funny"
+    },
+    {
+     "who": "kai",
+     "name": "Kai",
+     "text": "What do you mean?",
+     "emotion": "hurt",
+     "mood": 50,
+     "thought": "He’s mocking me again. Please stop."
+    },
+    {
+     "who": "me",
+     "name": "Theo",
+     "text": "nobody here even likes you, why do you bother coming"
+    },
+    {
+     "who": "kai",
+     "name": "Kai",
+     "text": "I don’t care what people say, I’m here to play football.",
+     "emotion": "hurt",
+     "mood": 40,
+     "thought": "I’m not going to let him get to me."
+    },
+    {
+     "who": "barros",
+     "name": "Mr Barros",
+     "text": "Theo, that’s not acceptable. We’re not going to let you bully anyone here.",
+     "emotion": "neutral",
+     "mood": 70,
+     "thought": "I’ll step in if he keeps going."
+    }
+   ],
+   "suggestions": [],
+   "aftermath": [
+    {
+     "id": "kai",
+     "name": "Kai",
+     "thought": "I can’t believe he said that. I felt so small.",
+     "mood": 35
+    },
+    {
+     "id": "barros",
+     "name": "Mr Barros",
+     "thought": "I need to keep an eye on Theo. He’s acting out because of his own issues.",
+     "mood": 65
+    }
+   ]
+  },
+  "again": {
+   "busy": false,
+   "error": null,
+   "ended": false,
+   "wantsOut": null,
+   "ids": [
+    "kai",
+    "barros",
+    "sami"
+   ],
+   "kind": "approach",
+   "msgs": [
+    {
+     "who": "kai",
+     "name": "Kai",
+     "text": "Oh. Hey, Theo. Are you just gonna stand there staring or are we actually saying hi?",
+     "emotion": "anxious",
+     "mood": 33,
+     "thought": "He’s staring at me again. I hope he doesn't have his phone out this time."
+    },
+    {
+     "who": "me",
+     "name": "Theo",
+     "text": "hey. do you remember me?"
+    },
+    {
+     "who": "kai",
+     "name": "Kai",
+     "text": "Yeah, you? You’re the one who used to shout at me about my glasses.",
+     "emotion": "hurt",
+     "mood": 31,
+     "thought": "I want him to stop, but I’m still scared to stand up."
+    },
+    {
+     "who": "barros",
+     "name": "Mr Barros",
+     "text": "Kai, can you tell me what happened?",
+     "emotion": "calm",
+     "mood": 65,
+     "thought": "Need to find out details before reacting."
+    }
+   ],
+   "suggestions": [
+    {
+     "tone": "mock",
+     "text": "You’re so quiet, Kai. I guess that’s the new trend."
+    },
+    {
+     "tone": "provoke",
+     "text": "You still think that? Grow up."
+    },
+    {
+     "tone": "insult",
+     "text": "You’re just a joke, right?"
+    },
+    {
+     "tone": "intimidate",
+     "text": "No one cares about your glasses."
+    },
+    {
+     "tone": "make uncomfortable",
+     "text": "You’re just a little kid, are you?"
+    },
+    {
+     "tone": "back off",
+     "text": "Okay, I’m sorry. I didn’t mean to."
+    }
+   ],
+   "aftermath": null
+  }
+ }
+}

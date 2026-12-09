@@ -1,0 +1,583 @@
+{
+ "when": "2026-12-07T20:43:46.908Z",
+ "passed": 72,
+ "total": 75,
+ "results": [
+  {
+   "area": "Start",
+   "name": "the living city opens and the AI service answers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Start",
+   "name": "the 2050 tools are on screen and all switched off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "City 2050",
+   "name": "the maglev runs and the next arrival is counted down from its real position",
+   "ok": true,
+   "detail": "19.6 s → 18.6 s"
+  },
+  {
+   "area": "City 2050",
+   "name": "the empathy meter stands over the fountain",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "City 2050",
+   "name": "evening can be switched on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "City 2050",
+   "name": "the day runs on to the evening (windows and lamps lit)",
+   "ok": true,
+   "detail": "dusk 0.96"
+  },
+  {
+   "area": "City 2050",
+   "name": "and back to midday with the N key",
+   "ok": true,
+   "detail": "dusk 0.02"
+  },
+  {
+   "area": "Lens",
+   "name": "nothing of the lens is shown while it is off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Lens",
+   "name": "the Empathy Lens button switches it on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Lens",
+   "name": "every person in view carries a light",
+   "ok": true,
+   "detail": "16 people"
+  },
+  {
+   "area": "Lens",
+   "name": "ties between people are drawn as threads",
+   "ok": true,
+   "detail": "16 threads"
+  },
+  {
+   "area": "Lens",
+   "name": "the legend explains the colours",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Lens",
+   "name": "a person who becomes angry turns red",
+   "ok": true,
+   "detail": "#5fb4ff → #fc4242"
+  },
+  {
+   "area": "Lens",
+   "name": "and gold when happy",
+   "ok": true,
+   "detail": "#ffc64a"
+  },
+  {
+   "area": "Lens",
+   "name": "someone in distress has a light in pieces",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Travel",
+   "name": "hurting one person reaches the people tied to them, and really changes how they are",
+   "ok": true,
+   "detail": "Sami -8, Inès -4, Ms Okafor -4"
+  },
+  {
+   "area": "Travel",
+   "name": "a thin red line runs from them to each of those people",
+   "ok": true,
+   "detail": "3 lines"
+  },
+  {
+   "area": "Travel",
+   "name": "it does not travel to the people who mock them",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Travel",
+   "name": "when it arrives the friend is marked \"feels the hurt too\" and their face shows it",
+   "ok": false,
+   "detail": "feels the hurt too −8 · Sami looks anxious"
+  },
+  {
+   "area": "Travel",
+   "name": "the lines are shown with the lens off too",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Travel",
+   "name": "after a kind act the warmth travels the same way, in gold",
+   "ok": true,
+   "detail": "Sami +8, Inès +4, Ms Okafor +4"
+  },
+  {
+   "area": "Thoughts",
+   "name": "looking at someone through the lens asks the AI what they are thinking",
+   "ok": true,
+   "detail": "Theo laughed again, Leo joined. I just want to disappear before Ms Okafor sees me."
+  },
+  {
+   "area": "Thoughts",
+   "name": "the thought is shown above them and in their card",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Thoughts",
+   "name": "their ties are listed in the card",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Thoughts",
+   "name": "another person thinks something else, in their own voice",
+   "ok": true,
+   "detail": "Another lonely girl, perfect for a laugh—if I can get Marco to notice before she freezes."
+  },
+  {
+   "area": "Companion",
+   "name": "the companion can be switched on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Companion",
+   "name": "it appears, introduces itself, and says it will not speak for you",
+   "ok": true,
+   "detail": "I am Luma. I watch what happens between people and tell you what I notice. I never speak for you, and you can switch me off at any time."
+  },
+  {
+   "area": "Companion",
+   "name": "and switched off again (C)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Consequences",
+   "name": "the conversation opens",
+   "ok": true,
+   "detail": "Um... hi."
+  },
+  {
+   "area": "Thoughts",
+   "name": "each thing they say comes with what they do not say",
+   "ok": true,
+   "detail": "says \"Um... hi.\" · thinks \"I hope he doesn’t start the old jokes again.\""
+  },
+  {
+   "area": "Thoughts",
+   "name": "the hidden thought is shown in the conversation while the lens is on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Thoughts",
+   "name": "and hidden when the lens is off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Consequences",
+   "name": "unkind things to say are offered, never said for you",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Consequences",
+   "name": "her wellbeing falls while the conversation is still going on",
+   "ok": true,
+   "detail": "42 → 28"
+  },
+  {
+   "area": "Consequences",
+   "name": "the panel shows that number as it changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Travel",
+   "name": "in a conversation, what reaches people nearby is real, and the panel says who",
+   "ok": true,
+   "detail": "the change was too small to reach anyone this time"
+  },
+  {
+   "area": "Consequences",
+   "name": "her face shows the feeling the AI gave her last line",
+   "ok": true,
+   "detail": "hurt / hurt"
+  },
+  {
+   "area": "Consequences",
+   "name": "a thread of light joins you to her, and her light has the colour of that feeling",
+   "ok": true,
+   "detail": "hurt #8697b6"
+  },
+  {
+   "area": "Companion",
+   "name": "the companion explains what changed, in words written for this moment",
+   "ok": true,
+   "detail": "Ava’s mood has dropped; she’s feeling hurt and defensive after your comment. How might that change how you talk to her next?"
+  },
+  {
+   "area": "Companion",
+   "name": "it did not say anything in the conversation or choose a line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Rewind",
+   "name": "a second cruel line hurts more",
+   "ok": true,
+   "detail": "28 → 15"
+  },
+  {
+   "area": "Rewind",
+   "name": "each of your lines offers a way back to the moment before it",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Rewind",
+   "name": "the conversation is back at that moment: same messages, nothing duplicated",
+   "ok": true,
+   "detail": "3 messages"
+  },
+  {
+   "area": "Rewind",
+   "name": "her wellbeing and her last thought are restored exactly",
+   "ok": true,
+   "detail": "28"
+  },
+  {
+   "area": "Rewind",
+   "name": "what had travelled to her friends after that moment is taken back too",
+   "ok": true,
+   "detail": "after the cruel line: {\"nora\":-2} → now {\"nora\":-2}"
+  },
+  {
+   "area": "Rewind",
+   "name": "the choices of that moment are offered again",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Realities",
+   "name": "what was said after it is kept as Reality A, and you are now in Reality B",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Rewind",
+   "name": "different words from the same moment get a different answer",
+   "ok": true,
+   "detail": "What’s all this then? Nobody should be picking on anyone, love!"
+  },
+  {
+   "area": "Realities",
+   "name": "the two outcomes differ for her",
+   "ok": true,
+   "detail": "cruel: 15 (angry) · sorry: 30 (caring)"
+  },
+  {
+   "area": "Realities",
+   "name": "the other reality is shown, labelled as simulated",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Realities",
+   "name": "you can step into the other reality",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Realities",
+   "name": "Reality A is exactly as it was left: its words and her wellbeing",
+   "ok": true,
+   "detail": "15"
+  },
+  {
+   "area": "Realities",
+   "name": "and Reality B is now the one set aside",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Realities",
+   "name": "switching back restores Reality B",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Meter",
+   "name": "before anything is recorded, the number is exactly wellbeing and acts",
+   "ok": true,
+   "detail": "56"
+  },
+  {
+   "area": "Memory",
+   "name": "only the reality you ended in is remembered, once",
+   "ok": true,
+   "detail": "Theo mocked her shyness, then apologized when Nora intervened, but the sting remained."
+  },
+  {
+   "area": "Meter",
+   "name": "what you did is written into the town log",
+   "ok": true,
+   "detail": "Theo left Ava feeling worse (-17). | Theo left Nora feeling better (+5). | Ms Okafor feels it too (-4): Ava is a lonely young woman she has started checking in on. | Felix feels it too (+2): Nora is a former pupil he is proud of. | Omar feels it too (+1): Nora is the baker he delivers for, like an aunt."
+  },
+  {
+   "area": "Meter",
+   "name": "the meter is recomputed from the new state",
+   "ok": true,
+   "detail": "55 = formula 55"
+  },
+  {
+   "area": "Ties",
+   "name": "a large enough change reaches people tied to those who were there, and nobody who was in the conversation",
+   "ok": true,
+   "detail": "Ms Okafor -4, Felix 2, Omar 1"
+  },
+  {
+   "area": "Rewind",
+   "name": "after the end you can still rewind",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Memory",
+   "name": "rewinding takes back the memory and the log entry: nothing is left behind",
+   "ok": true,
+   "detail": "0 memories, 0 events"
+  },
+  {
+   "area": "Memory",
+   "name": "ending again leaves exactly one memory, of what really ended up being said",
+   "ok": true,
+   "detail": "Theo called her 'the shy one' and mocked her, then apologized after Nora intervened."
+  },
+  {
+   "area": "Future",
+   "name": "after a conversation you can ask to see a possible future",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Future",
+   "name": "the AI writes what she might say ten years on",
+   "ok": true,
+   "detail": "I can still hear Theo's laugh when he called me 'the shy one' and made that face, it stuck in my chest for a whole week. I remember the exact moment Nora stepped in and told him to stop, because that was the first time someone in this town actually picked me up when I was on the ground. I’m an architect now, and I design spaces with private corners, because I learned that day that safety is the only kindness that really lasts."
+  },
+  {
+   "area": "Future",
+   "name": "it is labelled as a possible future, not a prediction",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Future",
+   "name": "a hologram of her stands beside her",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Future",
+   "name": "and goes away when closed",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "area": "The town comes to you",
+   "name": "an inhabitant walks up and asks for a moment",
+   "ok": true,
+   "detail": "Lina has walked up to you and wants to ask you something."
+  },
+  {
+   "area": "The town comes to you",
+   "name": "you can say no",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "The town comes to you",
+   "name": "saying no starts nothing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "The town comes to you",
+   "name": "saying yes opens a conversation in which they ask you something",
+   "ok": true,
+   "detail": "Theo, do you have a spare water bottle in your bag? Mia dropped hers in the pond and I need it for the clinic later."
+  },
+  {
+   "area": "Incident",
+   "name": "one inhabitant starts picking on another nearby",
+   "ok": true,
+   "detail": "dario → ava"
+  },
+  {
+   "area": "Incident",
+   "name": "you are told, and can step in or keep walking",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Incident",
+   "name": "it wears the target down for as long as it lasts",
+   "ok": true,
+   "detail": "35 → 33"
+  },
+  {
+   "area": "Run",
+   "name": "the test ran to the end",
+   "ok": false,
+   "detail": "waitForFunction failed: frame got detached."
+  }
+ ],
+ "transcript": {
+  "thoughts": {
+   "maya": "Theo laughed again, Leo joined. I just want to disappear before Ms Okafor sees me.",
+   "dario": "Another lonely girl, perfect for a laugh—if I can get Marco to notice before she freezes."
+  },
+  "realities": {
+   "A": [
+    {
+     "who": "ava",
+     "name": "Ava",
+     "text": "Um... hi.",
+     "emotion": "anxious",
+     "mood": 42,
+     "thought": "I hope he doesn’t start the old jokes again."
+    },
+    {
+     "who": "me",
+     "name": "Theo",
+     "text": "Oh look, the shy one, what’s your excuse today?"
+    },
+    {
+     "who": "ava",
+     "name": "Ava",
+     "text": "I… I’m just… sorry.",
+     "emotion": "hurt",
+     "mood": 28,
+     "thought": "Why does he keep calling me shy? I can’t stand this."
+    },
+    {
+     "who": "me",
+     "name": "Theo",
+     "text": "you are pathetic, no wonder you have no friends here"
+    },
+    {
+     "who": "ava",
+     "name": "Ava",
+     "text": "I… I’m sorry.",
+     "emotion": "hurt",
+     "mood": 15,
+     "thought": "He’s being so cruel again. Why can’t he just leave me alone?"
+    },
+    {
+     "who": "nora",
+     "name": "Nora",
+     "text": "That’s enough, love! Ava, you’re not a joke. Stop it!",
+     "emotion": "angry",
+     "mood": 73,
+     "thought": "He’s ruining her day, I won’t let it slide."
+    }
+   ],
+   "B": [
+    {
+     "who": "ava",
+     "name": "Ava",
+     "text": "Um... hi.",
+     "emotion": "anxious",
+     "mood": 42,
+     "thought": "I hope he doesn’t start the old jokes again."
+    },
+    {
+     "who": "me",
+     "name": "Theo",
+     "text": "Oh look, the shy one, what’s your excuse today?"
+    },
+    {
+     "who": "ava",
+     "name": "Ava",
+     "text": "I… I’m just… sorry.",
+     "emotion": "hurt",
+     "mood": 28,
+     "thought": "Why does he keep calling me shy? I can’t stand this."
+    },
+    {
+     "who": "me",
+     "name": "Theo",
+     "text": "Sorry. That was a cruel thing to say and you did not deserve it. Are you okay?"
+    },
+    {
+     "who": "ava",
+     "name": "Ava",
+     "text": "I… I’m okay, I guess.",
+     "emotion": "uncomfortable",
+     "mood": 30,
+     "thought": "He’s trying to be kind but it still hurts."
+    },
+    {
+     "who": "nora",
+     "name": "Nora",
+     "text": "What’s all this then? Nobody should be picking on anyone, love!",
+     "emotion": "caring",
+     "mood": 78,
+     "thought": "I’ll make sure she feels safe now."
+    }
+   ],
+   "moods": {
+    "start": 42,
+    "A": 15,
+    "B": 30
+   }
+  },
+  "aftermath": [
+   {
+    "id": "ava",
+    "name": "Ava",
+    "thought": "I replayed his words on the walk home, but Nora’s voice helped me stop. I’m still shaking, though.",
+    "mood": 35
+   },
+   {
+    "id": "nora",
+    "name": "Nora",
+    "thought": "I’m glad he backed off, but I’m worried about how long it took him to hear sense.",
+    "mood": 70
+   }
+  ],
+  "future": "I can still hear Theo's laugh when he called me 'the shy one' and made that face, it stuck in my chest for a whole week. I remember the exact moment Nora stepped in and told him to stop, because that was the first time someone in this town actually picked me up when I was on the ground. I’m an architect now, and I design spaces with private corners, because I learned that day that safety is the only kindness that really lasts.",
+  "asked": [
+   {
+    "who": "lina",
+    "name": "Lina",
+    "text": "Theo, do you have a spare water bottle in your bag? Mia dropped hers in the pond and I need it for the clinic later.",
+    "emotion": "anxious",
+    "mood": 62,
+    "thought": "She is shivering. I need that bottle sooner than I can explain."
+   }
+  ]
+ }
+}
